@@ -114,10 +114,10 @@ SmartStore/
 
 ## Team
 
-- Member 1
-- Member 2
-- Member 3
-- Member 4
+- Daniel Cheong
+- Darren Leow 
+- Firdaus
+- Ming Wei
 
 ## License
 
